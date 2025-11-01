@@ -1,0 +1,35 @@
+Create a modern, responsive, and professional frontend UI for a web app called NeuroScreen Pro using React (Vite) and CSS only (no UI libraries).
+
+The app is a medical diagnostic assistant that analyzes face and voice videos to detect early signs of neurological disorders.
+
+Layout requirements:
+
+Dark background, clean and minimal style (medical-tech look).
+
+Centered layout (horizontally and vertically).
+
+Top section: logo (🧠) and title “NeuroScreen Pro”, subtitle in Arabic “تحليل الوجه والصوت بدقة عالية”.
+
+Middle section: card with input field for backend URL (default: http://127.0.0.1:8000), file upload input for video, checkbox labeled “Force”, and a blue primary button labeled “بدء التحليل”.
+
+Add a small link to “API Docs” (points to /docs).
+
+Below that, add a “Result Card” placeholder that will show the analysis result later (e.g., “لم يتم التحليل بعد”).
+
+Technical requirements:
+
+Use functional React components (App.jsx) and a separate CSS file (App.css).
+
+Use flexbox or grid to center content.
+
+Use rounded cards, subtle shadows, and hover effects for interactivity.
+
+Make text RTL-friendly and readable.
+
+Ensure the design looks professional enough for a medical exhibition demo.
+
+Output only two files:
+
+Full content of App.jsx
+
+Full content of App.css
